@@ -12,5 +12,5 @@
 <p align="center">With that, I would like to close this with a farewell. Thank you for reading and I hope you like the projects I have made. Adieu!</p>
 
 <p align="center">
-  <img src="https://i.namu.wiki/i/FG_kh5C2_sHl0kUjswLtUsY6-heDF_se8kdR7CGdKkaHxQglpC-FkSlOE57_Gu6pFHrpvAUCVpsLhebRGdQoxCi4iG0hmenIqce5Qgq2OYsx-xoUbarmRJ1HYY7y-0P0MAHoqz3IWW8uakgY_jRvPgvvzhHFXpZ8Tn02bSinTsg.webp" alt="Decorative image" width="500">
+  <img src="./images/makochan.png" alt="igjiodfjgdfgd">
 </p>
