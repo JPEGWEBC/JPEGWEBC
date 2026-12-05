@@ -1,6 +1,10 @@
 ## ABOUT ME
 
 <p align="center">
+<img src="./images/New Project 114 [01FBB1C].png" alt="sidjidjisds">
+</p>
+
+<p align="center">
   Hello there! I'm <strong>333</strong>, though you can also call me Jay. I'm a hobbyist coder based in the Philippines with nearly 6 years of experience exploring and learning different aspects of coding. Beyond programming, I have a strong interest in various creative fields, including <em>graphic design, digital and traditional art, and video editing</em>, which I've been exploring for almost 11 years.</p>
 
 <p align="center">I enjoy experimenting with different tools, learning new skills, and expressing my creativity through various mediums. I'm a generalist at heart, which makes me open to learn something new.</p>
@@ -10,7 +14,3 @@
 >Also, the resources for my Rainmeter widgets are credited to their own respective copyright holders unless stated otherwise.
 
 <p align="center">With that, I would like to close this with a farewell. Thank you for reading and I hope you like the projects I have made. Adieu!</p>
-
-<p align="center">
-  <img src="./images/makochan.png" alt="igjiodfjgdfgd">
-</p>
