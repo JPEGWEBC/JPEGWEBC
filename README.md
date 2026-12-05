@@ -1,7 +1,9 @@
 ## ABOUT ME
 
 <p align="center">
-<img src="./images/New Project 114 [01FBB1C].png" alt="sidjidjisds">
+  <img src="./images/New%20Project%20114%20%5B01FBB1C%5D.png"
+       alt="Header"
+       width="600">
 </p>
 
 <p align="center">
